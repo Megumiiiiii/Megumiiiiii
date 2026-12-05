@@ -25,9 +25,9 @@
     "oid": "127885c1b1eef68bd77e48c22183c58c7e01d039"
   },
   "Megumiiiiii/Megumiiiiii": {
-    "added": 8841,
-    "deleted": 3574,
-    "oid": "6fbe04116598286c6929e460be8942adcff0dbc6"
+    "added": 8866,
+    "deleted": 3595,
+    "oid": "6087bd86cedb0e7496dec9da6ff47e0a368e9cdf"
   },
   "Megumiiiiii/Sarcophagus": {
     "added": 309,
@@ -147,12 +147,17 @@
   "Megumiiiiii/hermes-recovery": {
     "added": 0,
     "deleted": 0,
-    "oid": "e30b16d971134bb82ce7f6a713da36a01d2e752b"
+    "oid": "617f988faf015726ef9bf39ae043b38b32f58da3"
+  },
+  "Megumiiiiii/hermes-subagent-acp": {
+    "added": 639,
+    "deleted": 0,
+    "oid": "2543935b6752b28f25a6a1de5e8ce60756f166b8"
   },
   "Megumiiiiii/icyteru": {
     "added": 99,
     "deleted": 2,
-    "oid": "a2ea158be094202092a32d016c0dd685bfcb167c"
+    "oid": "98dcc27b82c84d031e7738f492d83718ae75ed9c"
   },
   "Megumiiiiii/ijo": {
     "added": 10584,
@@ -250,9 +255,9 @@
     "oid": "a603f418e4b6d286f0c8e32b62b18c85a16915f3"
   },
   "Megumiiiiii/portofolio": {
-    "added": 109117,
-    "deleted": 102414,
-    "oid": "fc784c18c6f90983953b79e8b45281b782db9029"
+    "added": 109136,
+    "deleted": 102429,
+    "oid": "2ccf25638adbeb8474e81b9d140e46456be68d60"
   },
   "Megumiiiiii/quickstart-arch": {
     "added": 2292,
