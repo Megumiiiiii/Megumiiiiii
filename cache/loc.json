@@ -25,9 +25,9 @@
     "oid": "127885c1b1eef68bd77e48c22183c58c7e01d039"
   },
   "Megumiiiiii/Megumiiiiii": {
-    "added": 9161,
-    "deleted": 3861,
-    "oid": "16675d033b4174e949739bbb42f6b10724d2355c"
+    "added": 9198,
+    "deleted": 3922,
+    "oid": "08b98c7cb517be487ea41b3d6e43112d6b02e0da"
   },
   "Megumiiiiii/Sarcophagus": {
     "added": 309,
@@ -53,6 +53,11 @@
     "added": 516,
     "deleted": 184,
     "oid": "517818419a8cdd35241707af6837232999e8d597"
+  },
+  "Megumiiiiii/agy-usage": {
+    "added": 0,
+    "deleted": 0,
+    "oid": "f87e84aab8b772041f3112813ff0bb8b3dbc5af3"
   },
   "Megumiiiiii/ai-joke-agent-one-liner": {
     "added": 0,
@@ -139,6 +144,11 @@
     "deleted": 0,
     "oid": "f63ddf61653e897a7792aa21c83a7e07c2f85e81"
   },
+  "Megumiiiiii/fuckwindowsexplorer": {
+    "added": 0,
+    "deleted": 0,
+    "oid": "6287610554c57a54d819207ac3b93ff3875286ae"
+  },
   "Megumiiiiii/galley-frame": {
     "added": 8782,
     "deleted": 0,
@@ -157,7 +167,7 @@
   "Megumiiiiii/hermes-recovery": {
     "added": 0,
     "deleted": 0,
-    "oid": "a0076f441cd938d8135cacc53e2fc30295e64b61"
+    "oid": "0245e3447ee2453f77deee1206a69ae0390e2856"
   },
   "Megumiiiiii/hermes-subagent-acp": {
     "added": 739,
@@ -167,7 +177,7 @@
   "Megumiiiiii/icyteru": {
     "added": 99,
     "deleted": 2,
-    "oid": "4602dea5b4bd179346aa667d78718a14d6fcb3f2"
+    "oid": "cd9503515376c0fbc3c4dd8794040094dbcf34e6"
   },
   "Megumiiiiii/ijo": {
     "added": 10584,
@@ -270,9 +280,14 @@
     "oid": "a603f418e4b6d286f0c8e32b62b18c85a16915f3"
   },
   "Megumiiiiii/portofolio": {
-    "added": 109328,
-    "deleted": 102641,
-    "oid": "56e44e91ddc739075d3c0b630a50b48d5047d909"
+    "added": 109374,
+    "deleted": 102679,
+    "oid": "56a37333fc3a9e64fcf197798e87d341bc7be3bc"
+  },
+  "Megumiiiiii/purge": {
+    "added": 9981,
+    "deleted": 2,
+    "oid": "f56929c15fa777313b1c7c29aaaa40218e2cf3f5"
   },
   "Megumiiiiii/quickstart-arch": {
     "added": 2292,
