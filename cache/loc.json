@@ -25,9 +25,9 @@
     "oid": "127885c1b1eef68bd77e48c22183c58c7e01d039"
   },
   "Megumiiiiii/Megumiiiiii": {
-    "added": 9377,
-    "deleted": 4056,
-    "oid": "a5a61408241cbc692db2333e5f3c1254d30ae213"
+    "added": 9402,
+    "deleted": 4077,
+    "oid": "d018c0d4863480e0901b8b914eb5a5752eac5e66"
   },
   "Megumiiiiii/Sarcophagus": {
     "added": 309,
@@ -155,9 +155,9 @@
     "oid": "cc6e325ca2e706367d12e14c26799a65b1add5cd"
   },
   "Megumiiiiii/hermes-hands": {
-    "added": 1344,
-    "deleted": 15,
-    "oid": "4848e97a07a75cd701020dca9f399f17f7c7efa3"
+    "added": 1628,
+    "deleted": 25,
+    "oid": "fb8db2ee98d42a22dc4c9ecbb31af40138abff6c"
   },
   "Megumiiiiii/hermes-nurse": {
     "added": 21,
@@ -167,7 +167,7 @@
   "Megumiiiiii/hermes-recovery": {
     "added": 0,
     "deleted": 0,
-    "oid": "3e7820290eeedc4b7fc1298f592faf8584cd26d2"
+    "oid": "ee35316d6f43bed7439c4d013a757473c1069052"
   },
   "Megumiiiiii/hermes-subagent-acp": {
     "added": 739,
@@ -175,9 +175,9 @@
     "oid": "8c7d2e3ac56a081d202c89b5771c99fa1366e1f2"
   },
   "Megumiiiiii/hodoku": {
-    "added": 0,
-    "deleted": 0,
-    "oid": "e15350207e5185691b689bf22871c441889b8dec"
+    "added": 775,
+    "deleted": 127,
+    "oid": "5b9e1551e0dc095f3acb5de1759654374beaa017"
   },
   "Megumiiiiii/icyteru": {
     "added": 99,
